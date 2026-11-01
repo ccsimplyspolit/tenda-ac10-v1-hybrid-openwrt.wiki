@@ -1,24 +1,24 @@
-### [[Home|Tenda AC10 V1.0 Wiki]]
+### [Tenda AC10 V1.0 Wiki](Home)
 
 **🇷🇺 Русский раздел (RU)**
-* [[ru/Home|Главная страница (RU)]]
-* [[ru/Hardware-Architecture|Аппаратная архитектура]]
-* [[ru/Binary-Reverse-Engineering|Реверс-инжиниринг]]
-* [[ru/Stock-Plus-Optimization|Оптимизация Stock+]]
-* [[ru/Hybrid-OpenWrt-4.14-Port|Порт OpenWrt 4.14]]
-* [[ru/Offline-TFTP-Recovery-Guide|TFTP-восстановление]]
-* [[ru/FAQ-and-Troubleshooting|Частые вопросы (FAQ)]]
+* [Главная страница (RU)](RU-Home)
+* [Аппаратная архитектура](RU-Hardware-Architecture)
+* [Реверс-инжиниринг](RU-Binary-Reverse-Engineering)
+* [Оптимизация Stock+](RU-Stock-Plus-Optimization)
+* [Порт OpenWrt 4.14](RU-Hybrid-OpenWrt-4.14-Port)
+* [TFTP-восстановление](RU-Offline-TFTP-Recovery-Guide)
+* [Частые вопросы (FAQ)](RU-FAQ-and-Troubleshooting)
 
 ---
 
 **🇬🇧 English Section (EN)**
-* [[en/Home|Home / Overview (EN)]]
-* [[en/Hardware-Architecture|Hardware Architecture]]
-* [[en/Binary-Reverse-Engineering|Binary Reverse Engineering]]
-* [[en/Stock-Plus-Optimization|Stock+ Optimization]]
-* [[en/Hybrid-OpenWrt-4.14-Port|Hybrid OpenWrt 4.14 Port]]
-* [[en/Offline-TFTP-Recovery-Guide|Offline TFTP Recovery]]
-* [[en/FAQ-and-Troubleshooting|FAQ & Troubleshooting]]
+* [Home / Overview (EN)](EN-Home)
+* [Hardware Architecture](EN-Hardware-Architecture)
+* [Binary Reverse Engineering](EN-Binary-Reverse-Engineering)
+* [Stock+ Optimization](EN-Stock-Plus-Optimization)
+* [Hybrid OpenWrt 4.14 Port](EN-Hybrid-OpenWrt-4.14-Port)
+* [Offline TFTP Recovery](EN-Offline-TFTP-Recovery-Guide)
+* [FAQ & Troubleshooting](EN-FAQ-and-Troubleshooting)
 
 ---
 
